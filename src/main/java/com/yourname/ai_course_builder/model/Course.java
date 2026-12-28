@@ -12,7 +12,7 @@ public class Course {
     private String topic;
     private String level;
 
-    @Column(length = 20000)
+    @Column(length = 100000)
     private String content;
 
     public Course() {
